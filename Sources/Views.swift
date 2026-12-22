@@ -50,12 +50,15 @@ struct RootView: View {
         }
         .frame(width: size.width, height: size.height)
         .clipped()
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
-        .ignoresSafeArea()
         .foregroundStyle(.white)
         .environment(\.colorScheme, .dark)
         .animation(.spring(response: 0.34, dampingFraction: 0.86), value: model.expanded)
         .animation(.spring(response: 0.34, dampingFraction: 0.86), value: model.collapsedSize)
+        // The window changes size at once, so the panel animates on a stage that never does. Otherwise it drifts up from the middle.
+        .frame(width: AppModel.expandedSize.width, height: AppModel.expandedSize.height, alignment: .top)
+        .geometryGroup()
+        .frame(minWidth: 0, maxWidth: .infinity, minHeight: 0, maxHeight: .infinity, alignment: .top)
+        .ignoresSafeArea()
     }
 }
 
