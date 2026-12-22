@@ -15,6 +15,7 @@ cat > "$APP/Contents/Info.plist" <<'P'
 <key>CFBundleIdentifier</key><string>local.focusnotch</string>
 <key>CFBundleName</key><string>FocusNotch</string>
 <key>CFBundleExecutable</key><string>FocusNotch</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleShortVersionString</key><string>1.0</string>
 <key>CFBundleVersion</key><string>1</string>

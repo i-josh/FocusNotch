@@ -23,6 +23,8 @@ Needs Xcode and macOS 14 or later.
 
 This creates `FocusNotch.app`. Move it to Applications and open it. Hover over the notch to expand it.
 
+The icon is drawn in code. To change it, edit `Tools/make-icon.swift`, run `swift Tools/make-icon.swift`, then build again.
+
 ## Setup
 
 - **Music:** allow FocusNotch to control Spotify or Music when macOS asks. It asks again after each rebuild, because the app is signed locally.
