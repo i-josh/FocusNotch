@@ -40,3 +40,7 @@ This creates `FocusNotch.app`. Move it to Applications and open it. Hover over t
 ```
 
 Checks the timer, sounds, device icons and window, and saves pictures of each state in the folder you name. Add `logic` or `ui` to run one half.
+
+## License
+
+[MIT](LICENSE)
